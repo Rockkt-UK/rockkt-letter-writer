@@ -1,0 +1,14 @@
+{
+  "name": "rockkt-letter-writer",
+  "displayName": "Rockkt Letter Writer",
+  "version": "1.0.0",
+  "description": "Writes a short, personal sales letter to one prospect in two versions, warm and direct, from details you give, and suggests one small gift that suits them. Never invents facts and only writes, so it can't send anything itself.",
+  "author": {
+    "name": "Rockkt",
+    "email": "hello@rockkt.com",
+    "url": "https://rockkt.com"
+  },
+  "homepage": "https://rockkt.com",
+  "license": "MIT",
+  "keywords": ["sales", "letter", "prospecting", "outreach", "writing"]
+}
