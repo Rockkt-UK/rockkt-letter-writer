@@ -9,6 +9,7 @@
     "url": "https://rockkt.com"
   },
   "homepage": "https://rockkt.com",
+  "privacyPolicyUrl": "https://github.com/Rockkt-UK/rockkt-letter-writer/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": ["sales", "letter", "prospecting", "outreach", "writing"]
 }

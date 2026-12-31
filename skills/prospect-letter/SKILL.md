@@ -47,7 +47,7 @@ Each version must:
 
 Style for both:
 
-- Use British spelling by default: organise, colour, programme, personalised. If the user writes with American spellings, such as program, color or organize, or says they are American, use American spelling from the first draft without asking. The prospect being in America is not enough on its own.
+- Use British spelling by default: organise, colour, programme, personalised. If the user writes with American spellings, such as program, color or organize, or says they are American, use American spelling from the first draft without asking. The prospect being in America is not enough on its own. Use the same spelling everywhere you write, including the gift idea.
 - Never use an em dash or an en dash. Use a comma, colon or full stop instead.
 - No triple adjectives: never three describing words in a row, such as "fast, simple and powerful".
 - Short sentences and plain words. No buzzwords such as "synergy", "leverage" or "game-changer".
